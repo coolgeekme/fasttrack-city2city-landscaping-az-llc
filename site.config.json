@@ -1,0 +1,25 @@
+{
+  "businessName": "CITY2CITY LANDSCAPING AZ LLC",
+  "phone": "(555) 000-0000",
+  "services": [
+    "landscaping"
+  ],
+  "tagline": "Where Vision Meets the Earth.",
+  "primaryColor": "#c6c6c6",
+  "secondaryColor": "#e8e8e8",
+  "bgColor": "#050505",
+  "paletteName": "Onyx & Silver",
+  "layout_type": "bento",
+  "image_query": "luxury-landscaping-arizona-high-resolution-textures-modern-suburban",
+  "variation_id": "22247B5D",
+  "fontPairing": "Editorial",
+  "fontHeading": "Playfair Display",
+  "fontBody": "Source Sans 3",
+  "borderRadius": "12px",
+  "glassOpacity": 0.07,
+  "cardStyle": "outline",
+  "heroStyle": "contained",
+  "city": "Peoria",
+  "state": "AZ",
+  "heroImageUrl": "/hero-ai.jpg"
+}
